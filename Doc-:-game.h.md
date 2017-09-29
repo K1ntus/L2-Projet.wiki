@@ -1,7 +1,6 @@
-Source page : http://dept-info.labri.fr/ENSEIGNEMENT/edd/undead/game_8h.html
-Go to this page for a detailed function documentation
+Go to this page for a detailed function documentation : http://dept-info.labri.fr/ENSEIGNEMENT/edd/undead/game_8h.html
 
-This files describes the programming interface of a puzzle game, named 'Haunted Mirror'. More...
+This files describes the programming interface of a puzzle game, named 'Haunted Mirror'.
 `#include <stdbool.h>`
 
 Go to the [Source code](http://dept-info.labri.fr/ENSEIGNEMENT/edd/undead/game_8h_source.html) of this file
