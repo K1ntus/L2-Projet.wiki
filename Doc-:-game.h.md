@@ -3,10 +3,10 @@ Go to this page for a detailed function documentation : http://dept-info.labri.f
 This files describes the programming interface of a puzzle game, named 'Haunted Mirror'.
 `#include <stdbool.h>`
 
-Go to the [Source code](http://dept-info.labri.fr/ENSEIGNEMENT/edd/undead/game_8h_source.html) of this file
-
-
-## Macros
+Go to the [Source code](http://dept-info.labri.fr/ENSEIGNEMENT/edd/undead/game_8h_source.html) of this file   
+   
+   
+## Macros   
 `#define 	NB_POSSIBLE_FILLINGS   6`
  
 `#define 	NB_DIR   4`
