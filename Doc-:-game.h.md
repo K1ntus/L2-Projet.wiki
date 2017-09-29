@@ -1,4 +1,5 @@
 Source page : http://dept-info.labri.fr/ENSEIGNEMENT/edd/undead/game_8h.html
+Go to this page for a detailed function documentation
 
 This files describes the programming interface of a puzzle game, named 'Haunted Mirror'. More...
 `#include <stdbool.h>`
@@ -73,7 +74,7 @@ Go to the [Source code](http://dept-info.labri.fr/ENSEIGNEMENT/edd/undead/game_8
  
 `bool 	is_game_over (cgame g)`
  	Test if the game is over (that is the grid is filled according to the requirements).
- 
+
 `void 	restart_game (game g)`
  	Restart a game by cleaning monsters from the board.
  
