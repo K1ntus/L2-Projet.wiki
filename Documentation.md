@@ -1,0 +1,1 @@
+[[https://github.com/K1ntus/L2-Projet/wiki/Doc-:-game.h| [[my internal link|internal-ref]]]
