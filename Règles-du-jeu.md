@@ -1,6 +1,8 @@
 
 
-This game was originally invented by David Millar, under the name 'Haunted Mirror Maze'. A demo of this game is provided in the Simon Tatham's Portable Puzzle Collection, under the name '[https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/undead.html](Undead)'.
+This game was originally invented by David Millar, under the name 'Haunted Mirror Maze'. A demo of this game is provided in the Simon Tatham's Portable Puzzle Collection, under the name 'Undead'. See here for more information :   
+https://www.chiark.greenend.org.uk/~sgtatham/puzzles/js/undead.html   
+   
 
 The game board is a grid of 4x4 squares, that initially contains some diagonal mirrors (/ or \). The aim of the game is to place a ghost (G), a vampire (V) or a zombie (Z) on each empty square of the board, so that the expected number of monsters (given by labels on the four sides) can be seen in each direction, and the total number of monsters of each type match the indicated number.
 
