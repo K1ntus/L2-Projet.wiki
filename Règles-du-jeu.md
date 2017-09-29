@@ -10,17 +10,17 @@ We use coordinates for the squares of the grid, (0,0) being the bottom left corn
 
     Here is an example of a game at start and its solution at end.
 
-|   Z:5 V:2 G:2   |   Z:5 V:2 G:2   |
-|                 |                 |
-|     0 3 3 0     |     0 3 3 0     |
-|                 |                 |
-|  3  \     /  2  |  3  \ V V /  2  |
-|  3  \        3  |  3  \ Z Z Z  3  |
-|  2      \ /  0  |  2  Z G \ /  0  | 
-|  0  \     \  0  |  0  \ Z G \  0  |
-|                 |                 |
-|     0 3 2 3     |     0 3 2 3     |
-|                 |                 |
-|     start       |     solution    |
+> |   Z:5 V:2 G:2   |   Z:5 V:2 G:2   |
+> |                 |                 |
+> |     0 3 3 0     |     0 3 3 0     |
+> |                 |                 |
+> |  3  \     /  2  |  3  \ V V /  2  |
+> |  3  \        3  |  3  \ Z Z Z  3  |
+> |  2      \ /  0  |  2  Z G \ /  0  | 
+> |  0  \     \  0  |  0  \ Z G \  0  |
+> |                 |                 |
+> |     0 3 2 3     |     0 3 2 3     |
+> |                 |                 |
+> |     start       |     solution    |
 
 Observe for example that the label 0 on the left of North line says that no monster should be visible from there, thus squares (1,3) and (2,3) must contain monsters not visible when reflected in a mirror, that is Vampires.
